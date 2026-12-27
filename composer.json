@@ -1,0 +1,23 @@
+{
+    "name": "mirtayna/mobiledevice",
+    "type": "phpbb-extension",
+    "description": "Показывает устройство, с которого отправлен пост (iPhone, Android и т. п.), в мини-профиле темы. Работает и на ЧПУ-страницах phpBB SEO Framework Lite.",
+    "version": "1.0.0",
+    "time": "2026-12-27",
+    "license": "GPL-2.0-only",
+    "authors": [
+        {
+            "name": "Дмитрий Королёв"
+        }
+    ],
+    "require": {
+        "php": ">=8.1.0",
+        "phpbb/phpbb": ">=3.3.0,<4.0.0@dev"
+    },
+    "extra": {
+        "display-name": "Mobile Device (mirtayna)",
+        "soft-require": {
+            "phpbb/phpbb": ">=3.3.0,<4.0.0@dev"
+        }
+    }
+}

@@ -1,0 +1,9 @@
+services:
+    mirtayna.mobiledevice.listener:
+        class: mirtayna\mobiledevice\event\listener
+        arguments:
+            - '@language'
+            - '@request'
+            - '@user'
+        tags:
+            - { name: event.listener }
